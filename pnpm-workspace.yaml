@@ -1,2 +1,5 @@
 overrides:
   yjs: 13.6.27
+strictDepBuilds: false
+ignoredBuiltDependencies:
+  - cypress
